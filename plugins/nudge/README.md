@@ -1,4 +1,4 @@
-# Nudge for Claude Code (0.50.28)
+# Nudge for Claude Code (0.50.29)
 
 ## Is it installed?
 
