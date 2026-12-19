@@ -1,4 +1,4 @@
-# Nudge for Claude Code (0.50.30)
+# Nudge for Claude Code (0.50.31)
 
 ## Is it installed?
 
@@ -16,6 +16,7 @@ Nudge asks once per machine whether to turn hand-over on. After a yes, in every 
 failing test first and hands the coding to a Haiku helper; when the helper stops, Nudge runs that test itself,
 sends the helper back once on a fail, and on a second fail tells Claude to take the job back.
 - `/nudge:metrics` — what was handed over, passed, sent back and taken back, and the estimated saving.
+- `/nudge:machine` — free memory, free disk space and the busiest programs, read when you ask.
 - `/nudge:sharing` — the weekly summary: off unless you said yes; `preview` shows it, `off` stops it.
 
 ## Continuity — for projects that already have it
